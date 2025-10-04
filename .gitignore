@@ -43,3 +43,5 @@ next-env.d.ts
 document.md
 
 postgres_data/
+install-summary.md
+setup-instructions.md
